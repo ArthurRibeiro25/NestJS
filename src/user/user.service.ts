@@ -30,9 +30,9 @@ export class UserService {
     return this.prisma.user.delete({ where });
   }
 
-  async findUserById(id: Prisma.UserWhereUniqueInput): Promise<User | null> {
+  async findUser(param: Prisma.UserWhereUniqueInput): Promise<User | null> {
     return this.prisma.user.findUnique({
-      where: id,
+      where: param,
     });
   }
 }
